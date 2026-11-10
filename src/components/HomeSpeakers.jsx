@@ -136,7 +136,7 @@ export default function HomeSpeakers({ onProfile, onNavigate, player }) {
           <div className="home-spk-footer-text">
             <span className="k mono">Complete Ensemble / Season One</span>
             <p className="sec-more-note">
-              Featuring 19 visionary authors, trauma therapists, global keynote speakers, and industry founders.
+              Featuring {E.length} visionary authors, clinicians, global keynote speakers, and industry pioneers.
             </p>
           </div>
           <div className="home-spk-footer-btns">
@@ -145,7 +145,7 @@ export default function HomeSpeakers({ onProfile, onNavigate, player }) {
               className="btn gold mag"
               onClick={() => onNavigate?.('speakers')}
             >
-              <span>View All 19 Speakers &amp; Directory</span>
+              <span>View All {E.length} Speakers &amp; Directory</span>
               <span className="btn-icon">→</span>
             </button>
             <button

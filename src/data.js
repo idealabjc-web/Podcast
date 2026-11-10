@@ -445,6 +445,69 @@ const SPEAKERS = [
       ['A truly masterclass episode on authentic leadership and workplace wellbeing.', 'Listener, Cape Town']
     ]
   },
+  {
+    img: 'Dr. Shannette Bone',
+    g: 'Dr. Shannette Bone',
+    f: 'Shannette',
+    r: 'Educator, Transformational Speaker & Mental Health Advocate',
+    o: 'Founder & CEO, Resilient Leadership Institute',
+    n: 'The Power of Emotional Resilience & Academic Empowerment',
+    c: 'Mental Wellness & Transformational Leadership',
+    m: 45,
+    tags: ['Resilience', 'Mental Wellness', 'Empowerment', 'Education', 'Leadership'],
+    bio: 'Dr. Shannette Bone is a visionary educator, transformational keynote speaker, and mental health advocate dedicated to unlocking authentic potential across communities, educational institutions, and executive teams.\n\nDrawing on decades of expertise in behavioral science, community advocacy, and personal development, Dr. Bone empowers individuals to navigate trauma, overcome systemic barriers, and build enduring emotional resilience.\n\nHer transformative keynote addresses and workshops have inspired thousands globally to lead with purpose, embrace self-compassion, and turn adversity into sustainable impact.',
+    tk: [
+      'Building actionable daily frameworks for mental wellness and emotional endurance',
+      'Transforming personal adversity into a foundation for authentic leadership',
+      'Practical strategies for educators, mentors, and community advocates'
+    ],
+    q: [
+      ['Dr. Shannette’s words brought such profound clarity to my healing journey.', 'Listener, Chicago'],
+      ['An unforgettable session on the courage it takes to advocate for your mental wellness.', 'Listener, Atlanta']
+    ]
+  },
+  {
+    img: 'Dr. Ignacio Bonasa',
+    g: 'Dr. Ignacio Bonasa',
+    f: 'Ignacio',
+    r: 'Physician, Clinical Innovator & Healthcare Futurist',
+    o: 'Director of Integrative Medicine & Patient-Centered Care',
+    n: 'Redefining Healthcare: Empathy, Innovation & Clinical Excellence',
+    c: 'Integrative Health & Medical Leadership',
+    m: 48,
+    tags: ['Healthcare Innovation', 'Clinical Medicine', 'Integrative Health', 'Empathy', 'Wellness'],
+    bio: 'Dr. Ignacio Bonasa is an internationally recognized physician, clinical innovator, and healthcare futurist pioneering patient-centered medicine and empathy-driven clinical care.\n\nWith extensive clinical leadership across hospital systems and global research initiatives, Dr. Bonasa bridges cutting-edge medical science with holistic, compassionate healthcare.\n\nHe is a sought-after speaker on modernizing medical education, addressing physician burnout, and elevating human connection in high-technology medical environments.',
+    tk: [
+      'Bridging modern medical technology with empathetic patient-centered care',
+      'Overcoming clinical burnout through purpose-driven healthcare leadership',
+      'The future of preventative, accessible, and integrative medicine globally'
+    ],
+    q: [
+      ['Dr. Ignacio’s perspective on humanizing medicine is revolutionary and necessary.', 'Listener, Madrid'],
+      ['The most honest, compassionate physician interview I have ever heard on a podcast.', 'Listener, Boston']
+    ]
+  },
+  {
+    img: 'Preethi Balasubramanian',
+    g: 'Preethi Balasubramanian',
+    f: 'Preethi',
+    r: 'Technology Executive, AI Strategist & Women in Tech Advocate',
+    o: 'Global Head of Product & Enterprise Innovation',
+    n: 'Human-Centered AI & The Next Frontier of Tech Leadership',
+    c: 'Artificial Intelligence & Product Strategy',
+    m: 44,
+    tags: ['Artificial Intelligence', 'Product Strategy', 'Women in Tech', 'Enterprise Tech', 'Innovation'],
+    bio: 'Preethi Balasubramanian is an influential technology executive, AI strategist, and passionate advocate for women in leadership and STEM.\n\nLeading global digital transformation initiatives and enterprise product development, Preethi specializes in building ethical, human-centered artificial intelligence solutions that solve complex real-world challenges.\n\nAs a global keynote speaker and mentor, she actively champions inclusive workplace cultures, intentional product strategy, and empowering the next generation of women technologists.',
+    tk: [
+      'Balancing rapid AI disruption with ethical, human-centered product development',
+      'Actionable roadmaps for women stepping into enterprise tech executive roles',
+      'Fostering agility, psychological safety, and innovation in multidisciplinary engineering teams'
+    ],
+    q: [
+      ['Preethi’s breakdown of AI ethics made the most complex concepts accessible and inspiring.', 'Listener, San Francisco'],
+      ['A tour de force on navigating modern tech leadership as a woman of color.', 'Listener, Bengaluru']
+    ]
+  },
 ]
 
 // Episodes (one per speaker). Title falls back to the speaker's name until a real title is added.
