@@ -449,63 +449,63 @@ const SPEAKERS = [
     img: 'Dr. Shannette Bone',
     g: 'Dr. Shannette Bone',
     f: 'Shannette',
-    r: 'Educator, Transformational Speaker & Mental Health Advocate',
-    o: 'Founder & CEO, Resilient Leadership Institute',
-    n: 'The Power of Emotional Resilience & Academic Empowerment',
-    c: 'Mental Wellness & Transformational Leadership',
+    r: 'Owner, Manager & CEO at Shannette Bone ISur5ived | Non-Profit Director & Founder of I Survived Inc. LLC',
+    o: 'CEO & Founder, I Survived Inc. LLC | Huntsville, Alabama',
+    n: 'I Survived: Resilience, Overcoming Adversity & Empowering Communities',
+    c: 'Survival, Resilience & Non-Profit Leadership',
     m: 45,
-    tags: ['Resilience', 'Mental Wellness', 'Empowerment', 'Education', 'Leadership'],
-    bio: 'Dr. Shannette Bone is a visionary educator, transformational keynote speaker, and mental health advocate dedicated to unlocking authentic potential across communities, educational institutions, and executive teams.\n\nDrawing on decades of expertise in behavioral science, community advocacy, and personal development, Dr. Bone empowers individuals to navigate trauma, overcome systemic barriers, and build enduring emotional resilience.\n\nHer transformative keynote addresses and workshops have inspired thousands globally to lead with purpose, embrace self-compassion, and turn adversity into sustainable impact.',
+    tags: ['Survival', 'Resilience', 'Community Empowerment', 'Non-Profit Leadership', 'Advocacy'],
+    bio: 'Dr. Shannette Bone is the Owner, Manager, and CEO at Shannette Bone ISur5ived, and the Non-Profit Director, CEO, and Founder of I Survived Inc. LLC, based in Huntsville, Alabama.\n\nDedicated to community empowerment and survival advocacy, Dr. Bone leads initiatives that help individuals overcome life’s hardest trials, reclaim their inner strength, and build lasting resilience. Through her executive leadership, non-profit outreach, and administrative expertise, she serves as a compassionate advocate and transformational voice for survivors everywhere.',
     tk: [
-      'Building actionable daily frameworks for mental wellness and emotional endurance',
-      'Transforming personal adversity into a foundation for authentic leadership',
-      'Practical strategies for educators, mentors, and community advocates'
+      'The mission behind I Survived Inc. LLC and empowering survivors to thrive',
+      'Turning personal endurance into community impact and non-profit advocacy',
+      'Actionable frameworks for resilience, leadership, and emotional renewal'
     ],
     q: [
-      ['Dr. Shannette’s words brought such profound clarity to my healing journey.', 'Listener, Chicago'],
-      ['An unforgettable session on the courage it takes to advocate for your mental wellness.', 'Listener, Atlanta']
+      ['Dr. Shannette’s message of survival and resilience is deeply inspiring.', 'Listener, Birmingham'],
+      ['An authentic conversation about overcoming the odds and giving back to the community.', 'Listener, Atlanta']
     ]
   },
   {
     img: 'Dr. Ignacio Bonasa',
     g: 'Dr. Ignacio Bonasa',
     f: 'Ignacio',
-    r: 'Physician, Clinical Innovator & Healthcare Futurist',
-    o: 'Director of Integrative Medicine & Patient-Centered Care',
-    n: 'Redefining Healthcare: Empathy, Innovation & Clinical Excellence',
-    c: 'Integrative Health & Medical Leadership',
+    r: 'President & Founder, University of Happiness and Well-Being | President & Founder, Liderarte Factoría de Talento | Humanistic Leadership Researcher, Author & International Speaker',
+    o: 'President & Founder, Universidad de la Felicidad y del Bienestar & Liderarte Factoría de Talento',
+    n: 'Humanistic Leadership: Creating Healthier, Purpose-Driven Organizations',
+    c: 'Humanistic Leadership, Well-Being & Organizational Transformation',
     m: 48,
-    tags: ['Healthcare Innovation', 'Clinical Medicine', 'Integrative Health', 'Empathy', 'Wellness'],
-    bio: 'Dr. Ignacio Bonasa is an internationally recognized physician, clinical innovator, and healthcare futurist pioneering patient-centered medicine and empathy-driven clinical care.\n\nWith extensive clinical leadership across hospital systems and global research initiatives, Dr. Bonasa bridges cutting-edge medical science with holistic, compassionate healthcare.\n\nHe is a sought-after speaker on modernizing medical education, addressing physician burnout, and elevating human connection in high-technology medical environments.',
+    tags: ['Humanistic Leadership', 'Well-Being', 'Organizational Transformation', 'Education', 'Human-Centered Innovation'],
+    bio: 'Dr. Ignacio Bonasa Alzuria is President and Founder of the Universidad de la Felicidad y del Bienestar and President and Founding Partner of Liderarte Factoría de Talento. His professional career spans senior executive leadership, entrepreneurship, education, organizational transformation, and research into human well-being and leadership.\n\nHe has developed methodologies that integrate art, learning, human skills, purpose, and organizational transformation, with a particular focus on creating healthier and more human organizations. His work explores the intersection of leadership, well-being, education, and human-centered transformation, advocating for a model of progress in which innovation and technology remain at the service of people. He is the author of numerous articles and publications on leadership, well-being, and organizational transformation.',
     tk: [
-      'Bridging modern medical technology with empathetic patient-centered care',
-      'Overcoming clinical burnout through purpose-driven healthcare leadership',
-      'The future of preventative, accessible, and integrative medicine globally'
+      'Developing humanistic leadership methodologies that integrate art, purpose, and emotional skills',
+      'Transforming corporate structures into healthier, empathetic, and human-centered organizations',
+      'Advocating for technological innovation that always remains at the service of human well-being'
     ],
     q: [
-      ['Dr. Ignacio’s perspective on humanizing medicine is revolutionary and necessary.', 'Listener, Madrid'],
-      ['The most honest, compassionate physician interview I have ever heard on a podcast.', 'Listener, Boston']
+      ['Dr. Ignacio’s perspective on humanizing workplace leadership is profoundly inspiring.', 'Listener, Madrid'],
+      ['The most insightful conversation on the intersection of happiness, education, and leadership.', 'Listener, Barcelona']
     ]
   },
   {
     img: 'Preethi Balasubramanian',
     g: 'Preethi Balasubramanian',
     f: 'Preethi',
-    r: 'Technology Executive, AI Strategist & Women in Tech Advocate',
-    o: 'Global Head of Product & Enterprise Innovation',
-    n: 'Human-Centered AI & The Next Frontier of Tech Leadership',
-    c: 'Artificial Intelligence & Product Strategy',
+    r: 'Business Consultant & Fractional Executive | Bestselling Business & Children’s Author | Anthology Curator & Speaker | Founder, Wonder EA & Wondering Pages',
+    o: 'Founder, Wonder EA & Wondering Pages',
+    n: 'Replacing Operational Chaos with Systems, Structure & Sustainable Growth',
+    c: 'Fractional Operations, Business Systems & Sustainable Growth',
     m: 44,
-    tags: ['Artificial Intelligence', 'Product Strategy', 'Women in Tech', 'Enterprise Tech', 'Innovation'],
-    bio: 'Preethi Balasubramanian is an influential technology executive, AI strategist, and passionate advocate for women in leadership and STEM.\n\nLeading global digital transformation initiatives and enterprise product development, Preethi specializes in building ethical, human-centered artificial intelligence solutions that solve complex real-world challenges.\n\nAs a global keynote speaker and mentor, she actively champions inclusive workplace cultures, intentional product strategy, and empowering the next generation of women technologists.',
+    tags: ['Business Systems', 'Fractional Executive', 'Operations', 'Sustainable Growth', 'Founder Freedom'],
+    bio: 'If every client, decision, approval, question, and problem comes back to you, your business hasn\'t truly become a business—it\'s become another full-time job.\n\nThat\'s where I come in.\n\nI\'m Preethi Balasubramanian, Founder of Wonder EA, Principal Consultant, and Fractional Operations Executive. I partner with coaches, consultants, thought leaders, and service-based businesses to replace operational chaos with systems, structure, and sustainable growth.\n\nClients typically bring me in when:\n• They\'re wearing every hat in the business\n• Growth has outpaced their operations\n• Processes exist only in their heads\n• Team members need more clarity and accountability\n• They know they need systems but don\'t know where to begin\n\nTogether, we build business systems that scale sustainably, streamline operations, and give founders their freedom back.',
     tk: [
-      'Balancing rapid AI disruption with ethical, human-centered product development',
-      'Actionable roadmaps for women stepping into enterprise tech executive roles',
-      'Fostering agility, psychological safety, and innovation in multidisciplinary engineering teams'
+      'How to transition from wearing every hat in your business to running scalable systems',
+      'Replacing operational chaos with documented structure, accountability, and clarity',
+      'Building sustainable growth models that give founders their time and freedom back'
     ],
     q: [
-      ['Preethi’s breakdown of AI ethics made the most complex concepts accessible and inspiring.', 'Listener, San Francisco'],
-      ['A tour de force on navigating modern tech leadership as a woman of color.', 'Listener, Bengaluru']
+      ['Preethi’s systems blueprint gave me back 20 hours a week in my business.', 'Listener, London'],
+      ['The most actionable, liberating episode on business operations and founder sanity.', 'Listener, Sydney']
     ]
   },
 ]

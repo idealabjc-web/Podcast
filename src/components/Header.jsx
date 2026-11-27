@@ -156,6 +156,7 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
           <div className="nav-sections-group">
             <small className="nav-group-label">Sections</small>
             <a href="#series" onClick={(ev) => handleSectionClick(ev, '#series')}>Series Banner</a>
+            <a href="#dubai" onClick={(ev) => handleSectionClick(ev, '#dubai')}>Dubai Broadcast</a>
             <a href="#eps" onClick={(ev) => handleSectionClick(ev, '#eps')}>Episodes</a>
             <a href="#latest" onClick={(ev) => handleSectionClick(ev, '#latest')}>Listen</a>
             <a href="#studio" onClick={(ev) => handleSectionClick(ev, '#studio')}>Studio</a>

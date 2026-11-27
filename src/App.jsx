@@ -4,6 +4,7 @@ import { usePlayer } from './hooks/usePlayer.js'
 import ScrollProgress from './components/ScrollProgress.jsx'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
+import DubaiHighlight from './components/DubaiHighlight.jsx'
 import SpeakersBanner from './components/SpeakersBanner.jsx'
 import EpisodeStack from './components/EpisodeStack.jsx'
 import SpeakersPage from './components/SpeakersPage.jsx'
@@ -98,6 +99,7 @@ export default function App() {
         {page === 'home' && (
           <>
             <Hero player={player} onNavigate={navigate} />
+            <DubaiHighlight onNavigate={navigate} />
             <EpisodeStack
               active={active}
               onChangeActive={setActive}

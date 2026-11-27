@@ -96,61 +96,56 @@ export default function Hero({ player, onNavigate }) {
           aria-modal="true"
           aria-labelledby="spk-lightbox-heading"
         >
-          <div className="spk-lightbox-backdrop" />
-
-          <button
-            type="button"
-            className="spk-lightbox-close"
-            onClick={() => setLightboxOpen(false)}
-            aria-label="Close lightbox"
-          >
-            ✕ Close
-          </button>
+          <div className="spk-lightbox-header" onClick={(e) => e.stopPropagation()}>
+            <div className="spk-lightbox-info">
+              <b id="spk-lightbox-heading">Dr. P Podcast · Official Series Banner</b>
+              <span>{E.length} Keynote Voices · High Resolution Lineup</span>
+            </div>
+            <div className="spk-lightbox-controls">
+              <button
+                type="button"
+                className="spk-lightbox-btn"
+                onClick={() => setIsZoomed((z) => !z)}
+                title={isZoomed ? 'Zoom out' : 'Zoom in (100%)'}
+              >
+                {isZoomed ? '⊖ Zoom Out' : '⊕ Zoom In'}
+              </button>
+              <a
+                href={bannerHd}
+                download="Dr-P-Podcast-Speakers-Banner.png"
+                className="spk-lightbox-btn primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ↓ Download HD
+              </a>
+              <button
+                type="button"
+                className="spk-lightbox-close"
+                onClick={() => setLightboxOpen(false)}
+                aria-label="Close lightbox"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
 
           <div
-            className={`spk-lightbox-content ${isZoomed ? 'is-zoomed' : ''}`}
-            onClick={(e) => e.stopPropagation()}
+            className={`spk-lightbox-body ${isZoomed ? 'zoomed' : ''}`}
+            onClick={(e) => {
+              e.stopPropagation()
+              setIsZoomed((z) => !z)
+            }}
+            title="Click image to toggle zoom"
           >
-            <div className="spk-lightbox-toolbar">
-              <div className="spk-lightbox-meta">
-                <b id="spk-lightbox-heading">Dr. P Podcast · Official Series Banner</b>
-                <span>{E.length} Keynote Voices · High Resolution Lineup</span>
-              </div>
-              <div className="spk-lightbox-btns">
-                <button
-                  type="button"
-                  className="spk-lightbox-action-btn"
-                  onClick={() => setIsZoomed((z) => !z)}
-                  title={isZoomed ? 'Zoom out' : 'Zoom in (100%)'}
-                >
-                  {isZoomed ? '⊖ Zoom Out' : '⊕ Zoom In'}
-                </button>
-                <a
-                  href={bannerHd}
-                  download="Dr-P-Podcast-Speakers-Banner.png"
-                  className="spk-lightbox-action-btn primary"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ↓ Download HD
-                </a>
-              </div>
-            </div>
-
-            <div
-              className="spk-lightbox-scroll"
-              onClick={() => setIsZoomed((z) => !z)}
-              title="Click image to toggle zoom"
-            >
-              <picture>
-                <source srcSet={bannerWebp} type="image/webp" />
-                <img
-                  src={bannerHd || bannerPng}
-                  alt="Dr. P Podcast Season 01 Full Speaker Lineup Banner in High Definition"
-                  className="spk-lightbox-img"
-                />
-              </picture>
-            </div>
+            <picture>
+              <source srcSet={bannerWebp} type="image/webp" />
+              <img
+                src={bannerHd || bannerPng}
+                alt="Dr. P Podcast Season 01 Full Speaker Lineup Banner in High Definition"
+                className="spk-lightbox-img"
+              />
+            </picture>
           </div>
         </div>
       )}
