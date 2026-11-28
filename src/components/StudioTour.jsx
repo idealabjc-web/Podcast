@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import studioMainJpg from '../img/drp-studio-backdrop.jpg'
-import studioReelVideo from '../img/drp-reel-4.mp4'
+const studioReelVideo = '/media/Podcast-promo.MP4'
 import loungeWebp from '../img/podcast-green-room-lounge.webp'
 import loungeJpg from '../img/podcast-green-room-lounge.jpg'
 

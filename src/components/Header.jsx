@@ -9,7 +9,7 @@ const PAGES = [
   { id: 'host', path: '/host', label: 'The Host' },
 ]
 
-export default function Header({ active, onSelectEpisode, page = 'home', onNavigate }) {
+export default function Header({ active, onSelectEpisode, page = 'home', onNavigate, onOpenApply }) {
   const [dd, setDd] = useState(false)
   const [nav, setNav] = useState(false)
   const e = E[active]
@@ -161,7 +161,17 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
             <a href="#latest" onClick={(ev) => handleSectionClick(ev, '#latest')}>Listen</a>
             <a href="#studio" onClick={(ev) => handleSectionClick(ev, '#studio')}>Studio</a>
             <a href="#how" onClick={(ev) => handleSectionClick(ev, '#how')}>For speakers</a>
-            <a href="#join" onClick={(ev) => handleSectionClick(ev, '#join')}>Join</a>
+            <a
+              href="#register"
+              onClick={(ev) => {
+                ev.preventDefault()
+                setNav(false)
+                if (typeof onOpenApply === 'function') onOpenApply()
+                window.dispatchEvent(new CustomEvent('open-apply-modal'))
+              }}
+            >
+              Apply now
+            </a>
           </div>
         </nav>
       </div>

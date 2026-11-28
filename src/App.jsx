@@ -16,6 +16,7 @@ import HowItWorks from './components/HowItWorks.jsx'
 import Footer from './components/Footer.jsx'
 import PlayerBar from './components/PlayerBar.jsx'
 import ProfilePanel from './components/ProfilePanel.jsx'
+import ApplyModal from './components/ApplyModal.jsx'
 import OscarIntro from './components/OscarIntro.jsx'
 
 const PATH_TO_PAGE = {
@@ -44,7 +45,14 @@ export default function App() {
   const [page, setPage] = useState(getInitialPage)
   const [active, setActive] = useState(0)
   const [profile, setProfile] = useState(null)
+  const [applyOpen, setApplyOpen] = useState(false)
   const [intro, setIntro] = useState(() => getInitialPage() === 'home')
+
+  useEffect(() => {
+    const onOpen = () => setApplyOpen(true)
+    window.addEventListener('open-apply-modal', onOpen)
+    return () => window.removeEventListener('open-apply-modal', onOpen)
+  }, [])
 
   const navigate = useCallback((nextPage) => {
     const target = PAGE_TO_PATH[nextPage] ? nextPage : 'home'
@@ -94,12 +102,13 @@ export default function App() {
         onSelectEpisode={setActive}
         page={page}
         onNavigate={navigate}
+        onOpenApply={() => setApplyOpen(true)}
       />
       <main id="top">
         {page === 'home' && (
           <>
             <Hero player={player} onNavigate={navigate} />
-            <DubaiHighlight onNavigate={navigate} />
+            <DubaiHighlight onNavigate={navigate} onOpenApply={() => setApplyOpen(true)} />
             <EpisodeStack
               active={active}
               onChangeActive={setActive}
@@ -116,7 +125,12 @@ export default function App() {
             />
             <Latest player={player} />
             <BehindTheMic isPage={false} onNavigate={navigate} />
-            <HowItWorks onProfile={setProfile} onNavigate={navigate} isPage={false} />
+            <HowItWorks
+              onProfile={setProfile}
+              onNavigate={navigate}
+              onOpenApply={() => setApplyOpen(true)}
+              isPage={false}
+            />
           </>
         )}
 
@@ -155,6 +169,10 @@ export default function App() {
         onClose={() => setProfile(null)}
         onNav={(d) => setProfile((p) => (p + d + E.length) % E.length)}
         player={player}
+      />
+      <ApplyModal
+        isOpen={applyOpen}
+        onClose={() => setApplyOpen(false)}
       />
       <PlayerBar player={player} />
     </>

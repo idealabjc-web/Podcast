@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import podcastDubaiImg from '../img/Podcast.jpeg'
 
-export default function DubaiHighlight({ onNavigate }) {
+export default function DubaiHighlight({ onNavigate, onOpenApply }) {
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [isZoomed, setIsZoomed] = useState(false)
   const sectionRef = useRef(null)
@@ -46,7 +46,7 @@ export default function DubaiHighlight({ onNavigate }) {
   }, [])
 
   const scrollToHow = () => {
-    const el = document.getElementById('how')
+    const el = document.getElementById('register') || document.getElementById('how')
     if (el) {
       const top = el.getBoundingClientRect().top + window.scrollY - 70
       window.scrollTo({ top, left: 0, behavior: 'smooth' })
@@ -140,9 +140,12 @@ export default function DubaiHighlight({ onNavigate }) {
                 <button
                   type="button"
                   className="btn gold sm"
-                  onClick={scrollToHow}
+                  onClick={() => {
+                    if (typeof onOpenApply === 'function') onOpenApply()
+                    window.dispatchEvent(new CustomEvent('open-apply-modal'))
+                  }}
                 >
-                  <span>Apply To Be Next Guest</span>
+                  <span>Apply now</span>
                   <span className="btn-icon">→</span>
                 </button>
               </div>

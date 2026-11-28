@@ -13,7 +13,7 @@ const FAQ = [
   ['Can I promote my own sessions?', 'Yes. Upcoming sessions appear on your profile and in the Coming up list, with a reminder button for listeners.'],
 ]
 
-export default function HowItWorks({ onProfile, onNavigate, isPage = false }) {
+export default function HowItWorks({ onProfile, onNavigate, onOpenApply, isPage = false }) {
   const upcoming = S.flatMap((s, i) => s.up.map((u) => ({ ...u, i })))
 
   return (
@@ -53,6 +53,44 @@ export default function HowItWorks({ onProfile, onNavigate, isPage = false }) {
           </div>
         )}
 
+        {/* ========================================================
+            OFFICIAL SPEAKER & GUEST REGISTRATION BANNER
+           ======================================================== */}
+        <div className="drp-register-card" id="register">
+          <div className="drp-register-badge">
+            <span className="drp-register-dot" />
+            <span>Official Guest &amp; Speaker Registration</span>
+          </div>
+
+          <h3 className="drp-register-title">
+            Register to Be a Guest on <em>Dr. P Podcast</em>
+          </h3>
+          <p className="drp-register-sub">
+            Share your voice, insights, and journey with our global audience. Click below to open the guest application form — all submissions are routed directly to <strong>drppodcasts@gmail.com</strong>.
+          </p>
+
+          <div style={{ display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap', marginTop: '16px' }}>
+            <button
+              type="button"
+              className="btn gold drp-submit-btn"
+              onClick={() => {
+                if (typeof onOpenApply === 'function') onOpenApply()
+                window.dispatchEvent(new CustomEvent('open-apply-modal'))
+              }}
+            >
+              <span>Apply now</span>
+              <span className="btn-icon">→</span>
+            </button>
+
+            <a
+              href="mailto:drppodcasts@gmail.com?subject=Dr.%20P%20Podcast%20Guest%20Inquiry"
+              className="drp-contact-link"
+            >
+              ✉ drppodcasts@gmail.com
+            </a>
+          </div>
+        </div>
+
         <h2 className="hd">Coming up</h2>
         <div style={{ margin: '24px 0 60px' }}>
           {upcoming.length === 0 && <p className="note">New sessions will be listed here as soon as they're scheduled.</p>}
@@ -78,13 +116,17 @@ export default function HowItWorks({ onProfile, onNavigate, isPage = false }) {
           </details>
         ))}
         <div style={{ marginTop: 34 }}>
-          <a
+          <button
+            type="button"
             className="btn gold"
-            href="mailto:podcast@drppodcast.fm?subject=Dr.%20P%20Podcast%20Guest%20Application"
-            data-c="Open"
+            onClick={() => {
+              if (typeof onOpenApply === 'function') onOpenApply()
+              window.dispatchEvent(new CustomEvent('open-apply-modal'))
+            }}
           >
-            Apply to be a guest →
-          </a>
+            <span>Apply now</span>
+            <span className="btn-icon">→</span>
+          </button>
         </div>
       </div>
     </section>
