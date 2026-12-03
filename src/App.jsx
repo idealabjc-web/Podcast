@@ -47,7 +47,10 @@ const PAGE_TO_PATH = {
 }
 
 function getInitialPage() {
-  const path = window.location.pathname.replace(/\/+$/, '').toLowerCase() || '/'
+  const path = window.location.pathname
+    .replace(/\/index\.html$/i, '')
+    .replace(/\/+$/, '')
+    .toLowerCase() || '/'
   return PATH_TO_PAGE[path] || 'home'
 }
 
@@ -69,7 +72,7 @@ export default function App() {
     const target = PAGE_TO_PATH[nextPage] ? nextPage : 'home'
     setPage(target)
     const nextPath = PAGE_TO_PATH[target]
-    if (window.location.pathname !== nextPath) {
+    if (window.location.pathname !== nextPath || window.location.hash) {
       window.history.pushState({ page: target }, '', nextPath)
     }
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
