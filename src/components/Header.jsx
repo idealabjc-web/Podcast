@@ -7,6 +7,7 @@ const PAGES = [
   { id: 'call-sheet', path: '/call-sheet', label: 'Call Sheet' },
   { id: 'studio', path: '/studio', label: 'The Studio' },
   { id: 'host', path: '/host', label: 'The Host' },
+  { id: 'event-podcast', path: '/event', label: '2027 Event', badge: 'NEW' },
 ]
 
 export default function Header({ active, onSelectEpisode, page = 'home', onNavigate, onOpenApply }) {
@@ -162,15 +163,10 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
             <a href="#studio" onClick={(ev) => handleSectionClick(ev, '#studio')}>Studio</a>
             <a href="#how" onClick={(ev) => handleSectionClick(ev, '#how')}>For speakers</a>
             <a
-              href="#register"
-              onClick={(ev) => {
-                ev.preventDefault()
-                setNav(false)
-                if (typeof onOpenApply === 'function') onOpenApply()
-                window.dispatchEvent(new CustomEvent('open-apply-modal'))
-              }}
+              href="/register"
+              onClick={(ev) => handlePageClick(ev, 'register')}
             >
-              Apply now
+              Register / Apply
             </a>
           </div>
         </nav>

@@ -12,6 +12,8 @@ import CallSheet from './components/CallSheet.jsx'
 import Latest from './components/Latest.jsx'
 import BehindTheMic from './components/BehindTheMic.jsx'
 import HostSection from './components/HostSection.jsx'
+import EventPodcastPage from './components/EventPodcastPage.jsx'
+import RegisterPage from './components/RegisterPage.jsx'
 import HowItWorks from './components/HowItWorks.jsx'
 import Footer from './components/Footer.jsx'
 import PlayerBar from './components/PlayerBar.jsx'
@@ -25,6 +27,13 @@ const PATH_TO_PAGE = {
   '/call-sheet': 'call-sheet',
   '/studio': 'studio',
   '/host': 'host',
+  '/event': 'event-podcast',
+  '/events': 'event-podcast',
+  '/event-podcast': 'event-podcast',
+  '/new-beginning': 'event-podcast',
+  '/2027': 'event-podcast',
+  '/register': 'register',
+  '/apply': 'register',
 }
 
 const PAGE_TO_PATH = {
@@ -33,10 +42,12 @@ const PAGE_TO_PATH = {
   'call-sheet': '/call-sheet',
   studio: '/studio',
   host: '/host',
+  'event-podcast': '/event',
+  register: '/register',
 }
 
 function getInitialPage() {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/'
+  const path = window.location.pathname.replace(/\/+$/, '').toLowerCase() || '/'
   return PATH_TO_PAGE[path] || 'home'
 }
 
@@ -160,6 +171,17 @@ export default function App() {
 
         {page === 'host' && (
           <HostSection isPage onNavigate={navigate} />
+        )}
+
+        {page === 'event-podcast' && (
+          <EventPodcastPage
+            onNavigate={navigate}
+            onOpenApply={() => setApplyOpen(true)}
+          />
+        )}
+
+        {page === 'register' && (
+          <RegisterPage onNavigate={navigate} />
         )}
 
         <Footer />
