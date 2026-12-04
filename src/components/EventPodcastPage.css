@@ -2066,18 +2066,40 @@
   position: relative;
   max-width: 1200px;
   margin: 0 auto;
-  padding: clamp(2rem, 4vw, 3.4rem) clamp(1.6rem, 4.5vw, 4.2rem);
+  padding: clamp(1.8rem, 3.2vw, 2.8rem) clamp(1.4rem, 3.5vw, 3.2rem);
   border-radius: 24px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 460px);
   align-items: center;
-  gap: clamp(1.5rem, 4vw, 3.5rem);
+  gap: clamp(1.6rem, 3.4vw, 3rem);
   border: 1.5px solid transparent;
   overflow: hidden;
   background:
     linear-gradient(135deg, rgba(24, 14, 72, .92), rgba(14, 8, 44, .95) 55%, rgba(44, 16, 92, .9)) padding-box,
     linear-gradient(120deg, rgba(39, 230, 255, .85), rgba(138, 77, 255, .4) 50%, rgba(196, 59, 255, .85)) border-box;
   box-shadow: 0 32px 80px -30px rgba(138, 77, 255, .65), 0 0 50px -22px rgba(39, 230, 255, .35);
+}
+
+.event-podcast-page .cta-left {
+  position: relative;
+  z-index: 1;
+  text-align: left;
+}
+
+.event-podcast-page .cta-right {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.event-podcast-page .cta-cal-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0 0.25rem;
 }
 
 .event-podcast-page .cta-box::before {
@@ -2191,16 +2213,162 @@
   transform: translate(3px, -3px);
 }
 
-@media (max-width: 860px) {
+.event-podcast-page .cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+  margin-top: 1.6rem;
+  position: relative;
+  z-index: 1;
+}
+
+.event-podcast-page .cta-call-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  white-space: nowrap;
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  font: 500 clamp(.86rem, 1vw, 1rem)/1 "Jost", sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #fff;
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(135deg, rgba(16, 10, 48, 0.92), rgba(28, 12, 68, 0.92)) padding-box,
+    linear-gradient(90deg, var(--cyan), var(--vio), var(--mag)) border-box;
+  box-shadow: 0 10px 28px -10px rgba(39, 230, 255, .45);
+  transition: transform .4s var(--ease), box-shadow .4s, background .35s;
+  cursor: pointer;
+}
+
+.event-podcast-page .cta-call-btn svg {
+  width: 17px;
+  height: 17px;
+  color: var(--cyan);
+  transition: transform .35s var(--ease), color .3s;
+}
+
+.event-podcast-page .cta-call-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 10px var(--green);
+  animation: epExPulse 1.8s ease-in-out infinite;
+  flex: none;
+}
+
+.event-podcast-page .cta-call-btn:hover,
+.event-podcast-page .cta-call-btn:focus-visible {
+  transform: translateY(-3px);
+  outline: none;
+  box-shadow: 0 16px 40px -8px rgba(39, 230, 255, .7), 0 0 26px rgba(196, 59, 255, .45);
+  background:
+    linear-gradient(135deg, rgba(26, 16, 78, 0.96), rgba(48, 18, 102, 0.96)) padding-box,
+    linear-gradient(90deg, var(--cyan), var(--mag)) border-box;
+}
+
+.event-podcast-page .cta-call-btn:hover svg {
+  transform: scale(1.1);
+  color: #fff;
+}
+
+.event-podcast-page .cta-cal-wrap {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(1.5rem, 2.8vw, 2.2rem);
+  border-top: 1px solid rgba(39, 230, 255, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.event-podcast-page .cta-cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.event-podcast-page .cta-cal-label {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-align: left;
+}
+
+.event-podcast-page .cta-cal-eyebrow {
+  display: block;
+  font: 500 clamp(0.68rem, 0.85vw, 0.82rem)/1.2 "Jost", sans-serif;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.event-podcast-page .cta-cal-title {
+  margin: 0.2rem 0 0;
+  font: 800 italic clamp(1.15rem, 2vw, 1.6rem)/1.15 "Montserrat", sans-serif;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.event-podcast-page .cta-cal-ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  font: 500 0.78rem/1 "Jost", sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(39, 230, 255, 0.4);
+  transition: transform 0.3s var(--ease), border-color 0.3s, background 0.3s, color 0.3s;
+}
+
+.event-podcast-page .cta-cal-ext:hover {
+  transform: translateY(-2px);
+  border-color: var(--cyan);
+  background: rgba(39, 230, 255, 0.16);
+  color: var(--cyan);
+}
+
+@media (max-width: 920px) {
   .event-podcast-page .cta-box {
     grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .event-podcast-page .cta-left {
     text-align: center;
   }
   .event-podcast-page .cta-script {
     transform-origin: center;
   }
-  .event-podcast-page .cta-btn {
+  .event-podcast-page .cta-actions {
+    justify-content: center;
+  }
+  .event-podcast-page .cta-cal-bar {
+    justify-content: center;
+  }
+  .event-podcast-page .cta-right {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .event-podcast-page .cta-btn,
+  .event-podcast-page .cta-cal-ext {
     width: 100%;
+    justify-content: center;
   }
 }
 

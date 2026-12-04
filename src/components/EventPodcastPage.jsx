@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import './EventPodcastPage.css'
+import { CalendlyInline, CALENDLY_BASE } from './CalendlyModal.jsx'
 
 const TOPICS_UP = [
   {
@@ -549,7 +550,7 @@ export default function EventPodcastPage({ onNavigate, onOpenApply }) {
           io.disconnect()
         }
       },
-      { threshold: 0.2 }
+      { threshold: 0.05 }
     )
     io.observe(s)
     return () => io.disconnect()
@@ -1032,22 +1033,43 @@ export default function EventPodcastPage({ onNavigate, onOpenApply }) {
         </div>
       </section>
 
-      {/* CLOSING CTA */}
+      {/* CLOSING CTA + SIDE-BY-SIDE CALENDLY BOOKING WIDGET */}
       <section className="drp-cta" id="register" ref={ctaRef} aria-labelledby="cta-title">
-        <div className="cta-box cta-rv">
-          <div>
+        <div className="cta-box cta-split cta-rv">
+          <div className="cta-left">
             <h2 className="cta-title" id="cta-title">
               Let the World<br />
               <span className="cta-script"><b>Hear Your Journey.</b></span>
             </h2>
-            <p className="cta-sub">Share your story on the global Dr.P Podcast Series.</p>
+            <p className="cta-sub">
+              Share your story on the global Dr.P Podcast Series. Have any doubts? Pick a slot on the right to book a quick discovery call with our team.
+            </p>
+            <div className="cta-actions">
+              <a className="cta-btn" href="/register" onClick={goRegister}>
+                <span>Reserve Your Session</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+              <a
+                href={CALENDLY_BASE}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cta-cal-ext"
+              >
+                <span className="cta-call-dot" aria-hidden="true" />
+                <span>Open Full Calendar ↗</span>
+              </a>
+            </div>
           </div>
-          <a className="cta-btn" href="/register" onClick={goRegister}>
-            <span>Reserve Your Session</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M7 17 17 7M8 7h9v9" />
-            </svg>
-          </a>
+
+          <div className="cta-right" id="book-call">
+            <div className="cta-cal-bar">
+              <span className="cta-call-dot" aria-hidden="true" />
+              <span className="cta-cal-eyebrow">Have Doubts? Book a Quick Call</span>
+            </div>
+            <CalendlyInline theme="event" compact />
+          </div>
         </div>
       </section>
     </div>

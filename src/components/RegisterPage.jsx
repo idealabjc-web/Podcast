@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import './RegisterPage.css'
+import CalendlyModal from './CalendlyModal.jsx'
 
 const SESSIONS = [
   'Session 01 · April 22–23, 2027 (Virtual Podcast)',
@@ -31,6 +32,7 @@ export default function RegisterPage({ onNavigate }) {
   })
   const [status, setStatus] = useState('idle') // 'idle' | 'sending' | 'success' | 'error'
   const [errorMsg, setErrorMsg] = useState('')
+  const [calendlyOpen, setCalendlyOpen] = useState(false)
 
   useEffect(() => {
     const prevTitle = document.title
@@ -143,7 +145,13 @@ export default function RegisterPage({ onNavigate }) {
               ← Back to Home
             </button>
           </div>
-          <span className="apply-pill-target mono">Direct: drppodcasts@gmail.com</span>
+          <button
+            type="button"
+            className="register-back-btn accent"
+            onClick={() => setCalendlyOpen(true)}
+          >
+            📅 Have Doubts? Book a Call
+          </button>
         </div>
 
         <div className="register-card">
@@ -366,6 +374,12 @@ export default function RegisterPage({ onNavigate }) {
           )}
         </div>
       </div>
+
+      <CalendlyModal
+        isOpen={calendlyOpen}
+        onClose={() => setCalendlyOpen(false)}
+        theme="gold"
+      />
     </section>
   )
 }
