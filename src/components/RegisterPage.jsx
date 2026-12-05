@@ -3,9 +3,10 @@ import './RegisterPage.css'
 import CalendlyModal from './CalendlyModal.jsx'
 
 const SESSIONS = [
-  'Session 01 · April 22–23, 2027 (Virtual Podcast)',
-  'Session 02 · July 14–15, 2027 (Virtual Podcast)',
-  'Session 03 · October 21–22, 2027 (Virtual Podcast)',
+  'Session 01 · February 10–11, 2027 (Virtual Podcast)',
+  'Session 02 · April 22–23, 2027 (Virtual Podcast)',
+  'Session 03 · July 14–15, 2027 (Virtual Podcast)',
+  'Session 04 · October 21–22, 2027 (Virtual Podcast)',
   'Flexible / General Dr. P Podcast Guest',
 ]
 

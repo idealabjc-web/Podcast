@@ -770,22 +770,29 @@ export default function EventPodcastPage({ onNavigate, onOpenApply }) {
               Every Dr.P Podcast session is hosted virtually. Select the dates that suit your schedule.
             </p>
             <div className="ex-dgrid">
-              <article className="ex-date ex-rv" style={{ '--d': '.15s' }}>
+              <article className="ex-date ex-rv" style={{ '--d': '.12s' }}>
                 <span className="ex-sn">Session 01</span>
+                <span className="ex-mo">February</span>
+                <span className="ex-dy">10–11</span>
+                <span className="ex-yr">2027</span>
+                <span className="ex-vt">Virtual Podcast</span>
+              </article>
+              <article className="ex-date ex-rv" style={{ '--d': '.24s' }}>
+                <span className="ex-sn">Session 02</span>
                 <span className="ex-mo">April</span>
                 <span className="ex-dy">22–23</span>
                 <span className="ex-yr">2027</span>
                 <span className="ex-vt">Virtual Podcast</span>
               </article>
-              <article className="ex-date ex-rv" style={{ '--d': '.3s' }}>
-                <span className="ex-sn">Session 02</span>
+              <article className="ex-date ex-rv" style={{ '--d': '.36s' }}>
+                <span className="ex-sn">Session 03</span>
                 <span className="ex-mo">July</span>
                 <span className="ex-dy">14–15</span>
                 <span className="ex-yr">2027</span>
                 <span className="ex-vt">Virtual Podcast</span>
               </article>
-              <article className="ex-date ex-rv" style={{ '--d': '.45s' }}>
-                <span className="ex-sn">Session 03</span>
+              <article className="ex-date ex-rv" style={{ '--d': '.48s' }}>
+                <span className="ex-sn">Session 04</span>
                 <span className="ex-mo">October</span>
                 <span className="ex-dy">21–22</span>
                 <span className="ex-yr">2027</span>
