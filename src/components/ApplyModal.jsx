@@ -79,7 +79,7 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
         _captcha: 'false',
       }
 
-      const res = await fetch('https://formsubmit.co/ajax/drppodcasts@gmail.com', {
+      const res = await fetch('https://formsubmit.co/ajax/contact@drppodcastseries.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -115,7 +115,7 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
       `• Story / Topic Overview:\n${form.message.trim() || 'None'}\n\n` +
       `Submitted via Dr. P Podcast Web Application.\n`
     )
-    window.open(`mailto:drppodcasts@gmail.com?subject=${subject}&body=${body}`, '_blank')
+    window.open(`mailto:contact@drppodcastseries.com?subject=${subject}&body=${body}`, '_blank')
   }
 
   const handleReset = () => {
@@ -156,14 +156,14 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
             <span className="apply-modal-tag">Application Delivered</span>
             <h3 className="apply-success-title">Thank You, {form.name.trim() || 'Speaker'}!</h3>
             <p className="apply-success-desc">
-              Your application has been dispatched directly to <strong>drppodcasts@gmail.com</strong>.
+              Your application has been dispatched directly to <strong>contact@drppodcastseries.com</strong>.
               Our production &amp; editorial team will review your proposal and get in touch within 48 hours.
             </p>
 
             <div className="apply-success-meta">
               <span>Direct Production Email:</span>
-              <a href="mailto:drppodcasts@gmail.com" className="apply-gold-link">
-                drppodcasts@gmail.com
+              <a href="mailto:contact@drppodcastseries.com" className="apply-gold-link">
+                contact@drppodcastseries.com
               </a>
             </div>
 
@@ -193,7 +193,7 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
                   <span className="apply-pulse-dot" />
                   Official Guest Application
                 </span>
-                <span className="apply-pill-target mono">Target: drppodcasts@gmail.com</span>
+                <span className="apply-pill-target mono">Target: contact@drppodcastseries.com</span>
               </div>
               <h2 className="apply-modal-title" id="apply-modal-title">
                 Apply to Be a Guest on <em>Dr. P Podcast</em>
@@ -292,7 +292,7 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
                   {status === 'sending' ? (
                     <>
                       <span className="apply-spinner" />
-                      <span>Sending to drppodcasts@gmail.com...</span>
+                      <span>Sending to contact@drppodcastseries.com...</span>
                     </>
                   ) : (
                     <>
@@ -304,8 +304,8 @@ export default function ApplyModal({ isOpen: propIsOpen, onClose: propOnClose })
 
                 <div className="apply-direct-note">
                   <span>Routing to:</span>
-                  <a href="mailto:drppodcasts@gmail.com" className="apply-email-tag">
-                    ✉ drppodcasts@gmail.com
+                  <a href="mailto:contact@drppodcastseries.com" className="apply-email-tag">
+                    ✉ contact@drppodcastseries.com
                   </a>
                 </div>
               </div>

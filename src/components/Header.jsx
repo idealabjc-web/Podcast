@@ -3,11 +3,11 @@ import { E } from '../data.js'
 
 const PAGES = [
   { id: 'home', path: '/', label: 'Home' },
+  { id: 'vws-series', path: '/vws-series', label: 'VWS Series' },
   { id: 'speakers', path: '/speakers', label: 'Speakers', badge: `${E.length}` },
   { id: 'call-sheet', path: '/call-sheet', label: 'Call Sheet' },
   { id: 'studio', path: '/studio', label: 'The Studio' },
   { id: 'host', path: '/host', label: 'The Host' },
-  { id: 'event-podcast', path: '/event', label: '2027 Event', badge: 'NEW' },
 ]
 
 export default function Header({ active, onSelectEpisode, page = 'home', onNavigate, onOpenApply }) {
@@ -39,11 +39,11 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
     }
   }
 
-  const handleSectionClick = (ev, hash) => {
+  const handleSectionClick = (ev, hash, targetPage = 'vws-series') => {
     setNav(false)
-    if (page !== 'home') {
+    if (page !== targetPage) {
       ev.preventDefault()
-      onNavigate?.('home')
+      onNavigate?.(targetPage)
       setTimeout(() => scrollToHash(hash), 80)
     }
   }
@@ -66,8 +66,8 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
       }
       return
     }
-    if (page !== 'home') {
-      onNavigate?.('home')
+    if (page !== 'vws-series') {
+      onNavigate?.('vws-series')
       setTimeout(() => scrollToHash('#eps'), 80)
       return
     }
@@ -156,12 +156,13 @@ export default function Header({ active, onSelectEpisode, page = 'home', onNavig
           </div>
           <div className="nav-sections-group">
             <small className="nav-group-label">Sections</small>
-            <a href="#series" onClick={(ev) => handleSectionClick(ev, '#series')}>Series Banner</a>
-            <a href="#dubai" onClick={(ev) => handleSectionClick(ev, '#dubai')}>Dubai Broadcast</a>
-            <a href="#eps" onClick={(ev) => handleSectionClick(ev, '#eps')}>Episodes</a>
-            <a href="#latest" onClick={(ev) => handleSectionClick(ev, '#latest')}>Listen</a>
-            <a href="#studio" onClick={(ev) => handleSectionClick(ev, '#studio')}>Studio</a>
-            <a href="#how" onClick={(ev) => handleSectionClick(ev, '#how')}>For speakers</a>
+            <a href="#experience" onClick={(ev) => handleSectionClick(ev, '#experience', 'home')}>2027 Sessions</a>
+            <a href="#book-call" onClick={(ev) => handleSectionClick(ev, '#book-call', 'home')}>Book a Call</a>
+            <a href="#dubai" onClick={(ev) => handleSectionClick(ev, '#dubai', 'vws-series')}>Dubai Broadcast</a>
+            <a href="#eps" onClick={(ev) => handleSectionClick(ev, '#eps', 'vws-series')}>Episodes</a>
+            <a href="#latest" onClick={(ev) => handleSectionClick(ev, '#latest', 'vws-series')}>Listen</a>
+            <a href="#studio" onClick={(ev) => handleSectionClick(ev, '#studio', 'vws-series')}>Studio</a>
+            <a href="#how" onClick={(ev) => handleSectionClick(ev, '#how', 'vws-series')}>For speakers</a>
             <a
               href="/register"
               onClick={(ev) => handlePageClick(ev, 'register')}

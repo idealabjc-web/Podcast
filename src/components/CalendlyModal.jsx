@@ -174,7 +174,7 @@ export default function CalendlyModal({ isOpen, onClose, theme = 'event' }) {
         <div className="cal-footer">
           <span>Questions about 2027 sessions, combo passes, or recording format? Pick any open slot above.</span>
           <span>
-            Or email <a href="mailto:drppodcasts@gmail.com">drppodcasts@gmail.com</a>
+            Or email <a href="mailto:contact@drppodcastseries.com">contact@drppodcastseries.com</a>
           </span>
         </div>
       </div>

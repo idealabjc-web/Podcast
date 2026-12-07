@@ -58,7 +58,7 @@ export default function RegisterPage({ onNavigate }) {
       `• Story / Key Lessons:\n${form.message.trim() || 'None'}\n\n` +
       `Submitted via Dr. P Podcast Registration Page.\n`
     )
-    window.open(`mailto:drppodcasts@gmail.com?subject=${subject}&body=${body}`, '_blank')
+    window.open(`mailto:contact@drppodcastseries.com?subject=${subject}&body=${body}`, '_blank')
   }
 
   const handleSubmit = async (e) => {
@@ -91,7 +91,7 @@ export default function RegisterPage({ onNavigate }) {
         _captcha: 'false',
       }
 
-      const res = await fetch('https://formsubmit.co/ajax/drppodcasts@gmail.com', {
+      const res = await fetch('https://formsubmit.co/ajax/contact@drppodcastseries.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -134,16 +134,16 @@ export default function RegisterPage({ onNavigate }) {
             <button
               type="button"
               className="register-back-btn accent"
-              onClick={() => onNavigate?.('event-podcast')}
+              onClick={() => onNavigate?.('home')}
             >
-              ← Back to 2027 Event
+              ← Back to Home
             </button>
             <button
               type="button"
               className="register-back-btn"
-              onClick={() => onNavigate?.('home')}
+              onClick={() => onNavigate?.('vws-series')}
             >
-              ← Back to Home
+              ← VWS Series
             </button>
           </div>
           <button
@@ -168,14 +168,14 @@ export default function RegisterPage({ onNavigate }) {
               <span className="apply-modal-tag">Registration Delivered</span>
               <h2 className="apply-success-title">Thank You, {form.name.trim() || 'Speaker'}!</h2>
               <p className="apply-success-desc">
-                Your registration has been dispatched directly to <strong>drppodcasts@gmail.com</strong>.
+                Your registration has been dispatched directly to <strong>contact@drppodcastseries.com</strong>.
                 Our production &amp; editorial team will review your proposal and get in touch within 48 hours.
               </p>
 
               <div className="apply-success-meta">
                 <span>Direct Production Email:</span>
-                <a href="mailto:drppodcasts@gmail.com" className="apply-gold-link">
-                  drppodcasts@gmail.com
+                <a href="mailto:contact@drppodcastseries.com" className="apply-gold-link">
+                  contact@drppodcastseries.com
                 </a>
               </div>
 
@@ -183,9 +183,9 @@ export default function RegisterPage({ onNavigate }) {
                 <button
                   type="button"
                   className="btn gold sm"
-                  onClick={() => onNavigate?.('event-podcast')}
+                  onClick={() => onNavigate?.('home')}
                 >
-                  <span>Back to 2027 Event</span>
+                  <span>Back to Home</span>
                   <span className="btn-icon">✓</span>
                 </button>
                 <button
@@ -205,7 +205,7 @@ export default function RegisterPage({ onNavigate }) {
                     <span className="apply-pulse-dot" />
                     Official Guest Application
                   </span>
-                  <span className="apply-pill-target mono">Target: drppodcasts@gmail.com</span>
+                  <span className="apply-pill-target mono">Target: contact@drppodcastseries.com</span>
                 </div>
                 <h1 className="apply-modal-title" id="register-page-title">
                   Apply to Be a Guest on <em>Dr. P Podcast</em>
@@ -353,7 +353,7 @@ export default function RegisterPage({ onNavigate }) {
                     {status === 'sending' ? (
                       <>
                         <span className="apply-spinner" />
-                        <span>Sending to drppodcasts@gmail.com...</span>
+                        <span>Sending to contact@drppodcastseries.com...</span>
                       </>
                     ) : (
                       <>
@@ -365,8 +365,8 @@ export default function RegisterPage({ onNavigate }) {
 
                   <div className="apply-direct-note">
                     <span>Routing to:</span>
-                    <a href="mailto:drppodcasts@gmail.com" className="apply-email-tag">
-                      ✉ drppodcasts@gmail.com
+                    <a href="mailto:contact@drppodcastseries.com" className="apply-email-tag">
+                      ✉ contact@drppodcastseries.com
                     </a>
                   </div>
                 </div>

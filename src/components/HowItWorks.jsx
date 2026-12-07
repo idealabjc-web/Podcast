@@ -66,7 +66,7 @@ export default function HowItWorks({ onProfile, onNavigate, onOpenApply, isPage 
             Register to Be a Guest on <em>Dr. P Podcast</em>
           </h3>
           <p className="drp-register-sub">
-            Share your voice, insights, and journey with our global audience. Click below to open the guest application form — all submissions are routed directly to <strong>drppodcasts@gmail.com</strong>.
+            Share your voice, insights, and journey with our global audience. Click below to open the guest application form — all submissions are routed directly to <strong>contact@drppodcastseries.com</strong>.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap', marginTop: '16px' }}>
@@ -83,10 +83,10 @@ export default function HowItWorks({ onProfile, onNavigate, onOpenApply, isPage 
             </button>
 
             <a
-              href="mailto:drppodcasts@gmail.com?subject=Dr.%20P%20Podcast%20Guest%20Inquiry"
+              href="mailto:contact@drppodcastseries.com?subject=Dr.%20P%20Podcast%20Guest%20Inquiry"
               className="drp-contact-link"
             >
-              ✉ drppodcasts@gmail.com
+              ✉ contact@drppodcastseries.com
             </a>
           </div>
         </div>

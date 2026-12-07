@@ -4,6 +4,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const SPA_ROUTES = [
+  'vws-series',
+  'vws',
+  'series',
   'speakers',
   'call-sheet',
   'studio',

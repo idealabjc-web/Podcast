@@ -377,18 +377,18 @@
   .ex-dh{margin:0;font:900 italic clamp(1.7rem,3.3vw,3.3rem)/1.1 "Montserrat",sans-serif;letter-spacing:-.025em}
   .ex-dh em{font-style:inherit;padding-right:.08em;background:linear-gradient(90deg,var(--cyan),var(--mag));-webkit-background-clip:text;background-clip:text;color:transparent}
   .ex-dsub{margin:.9rem auto 0;max-width:36rem;font:300 clamp(1rem,1.2vw,1.2rem)/1.65 "Jost",sans-serif;color:rgba(255,255,255,.86)}
-  .ex-dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,2rem);margin-top:clamp(1.6rem,3vw,2.6rem)}
-  .ex-date{--a:var(--cyan);--b:var(--vio);position:relative;padding:clamp(1.5rem,2.4vw,2.4rem) 1.2rem clamp(1.3rem,2vw,2rem);border-radius:18px;overflow:hidden;
+  .ex-dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.9rem,1.6vw,1.5rem);margin-top:clamp(1.6rem,3vw,2.6rem)}
+  .ex-date{--a:var(--cyan);--b:var(--vio);position:relative;padding:clamp(1.4rem,2.1vw,2.1rem) 1rem clamp(1.2rem,1.8vw,1.8rem);border-radius:18px;overflow:hidden;
     background:linear-gradient(165deg,rgba(34,22,92,.85),rgba(12,8,38,.92));border:1px solid rgba(255,255,255,.14);
     transition:transform .6s var(--ease),border-color .5s,box-shadow .5s}
-  .ex-date:nth-child(2){--a:var(--vio);--b:var(--mag)}.ex-date:nth-child(3){--a:var(--mag);--b:var(--cyan)}
+  .ex-date:nth-child(2){--a:var(--vio);--b:var(--mag)}.ex-date:nth-child(3){--a:var(--mag);--b:var(--cyan)}.ex-date:nth-child(4){--a:var(--cyan);--b:var(--mag)}
   .ex-date::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--a),var(--b));box-shadow:0 0 18px var(--a)}
   .ex-date::after{content:"";position:absolute;inset:auto -20% -45% -20%;height:70%;background:radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--a) 35%,transparent),transparent 70%);pointer-events:none}
   .ex-date:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--a) 75%,transparent);box-shadow:0 22px 50px -14px color-mix(in srgb,var(--a) 55%,transparent)}
   .ex-date span{display:block;position:relative;z-index:1}
   .ex-sn{font:500 clamp(.7rem,.9vw,.9rem)/1 "Jost",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.72)}
-  .ex-mo{margin-top:1rem;font:400 clamp(2rem,3.3vw,3.3rem)/1.1 "Yellowtail",cursive;color:var(--green);transform:rotate(-3deg);filter:drop-shadow(0 0 3px rgba(57,255,20,.85)) drop-shadow(0 0 12px rgba(57,255,20,.45))}
-  .ex-dy{margin-top:.45rem;font:400 clamp(2.6rem,4.8vw,4.8rem)/1 "Archivo Black","Arial Black",sans-serif;letter-spacing:-.01em;transform:skewX(-9deg);color:transparent;-webkit-text-stroke:2px var(--a);filter:drop-shadow(0 0 12px color-mix(in srgb,var(--a) 65%,transparent))}
+  .ex-mo{margin-top:1rem;font:400 clamp(1.7rem,2.5vw,2.7rem)/1.1 "Yellowtail",cursive;color:var(--green);transform:rotate(-3deg);filter:drop-shadow(0 0 3px rgba(57,255,20,.85)) drop-shadow(0 0 12px rgba(57,255,20,.45))}
+  .ex-dy{margin-top:.45rem;font:400 clamp(2.1rem,3.6vw,3.8rem)/1 "Archivo Black","Arial Black",sans-serif;letter-spacing:-.01em;white-space:nowrap;transform:skewX(-9deg);color:transparent;-webkit-text-stroke:2px var(--a);filter:drop-shadow(0 0 12px color-mix(in srgb,var(--a) 65%,transparent))}
   .ex-yr{margin-top:.6rem;font:500 clamp(.95rem,1.2vw,1.2rem)/1 "Jost",sans-serif;letter-spacing:.4em;color:#fff}
   .ex-vt{display:inline-block!important;margin-top:1.1rem;padding:.5rem 1rem;border-radius:999px;font:500 .72rem/1 "Jost",sans-serif;letter-spacing:.2em;text-transform:uppercase;border:1px solid color-mix(in srgb,var(--a) 70%,transparent);background:rgba(255,255,255,.05)}
 
@@ -612,9 +612,10 @@
       <h3 class="ex-dh ex-rv" style="--d:.1s">Reserve Your <em>Podcast Session.</em></h3>
       <p class="ex-dsub ex-rv" style="--d:.2s">Every Dr.P Podcast session is hosted virtually. Select the dates that suit your schedule.</p>
       <div class="ex-dgrid">
-        <article class="ex-date ex-rv" style="--d:.15s"><span class="ex-sn">Session 01</span><span class="ex-mo">April</span><span class="ex-dy">22&ndash;23</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
-        <article class="ex-date ex-rv" style="--d:.3s"><span class="ex-sn">Session 02</span><span class="ex-mo">July</span><span class="ex-dy">14&ndash;15</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
-        <article class="ex-date ex-rv" style="--d:.45s"><span class="ex-sn">Session 03</span><span class="ex-mo">October</span><span class="ex-dy">21&ndash;22</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
+        <article class="ex-date ex-rv" style="--d:.12s"><span class="ex-sn">Session 01</span><span class="ex-mo">February</span><span class="ex-dy">10&ndash;11</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
+        <article class="ex-date ex-rv" style="--d:.24s"><span class="ex-sn">Session 02</span><span class="ex-mo">April</span><span class="ex-dy">22&ndash;23</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
+        <article class="ex-date ex-rv" style="--d:.36s"><span class="ex-sn">Session 03</span><span class="ex-mo">July</span><span class="ex-dy">14&ndash;15</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
+        <article class="ex-date ex-rv" style="--d:.48s"><span class="ex-sn">Session 04</span><span class="ex-mo">October</span><span class="ex-dy">21&ndash;22</span><span class="ex-yr">2027</span><span class="ex-vt">Virtual Podcast</span></article>
       </div>
     </div>
 

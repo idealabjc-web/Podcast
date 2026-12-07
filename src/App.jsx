@@ -23,26 +23,29 @@ import OscarIntro from './components/OscarIntro.jsx'
 
 const PATH_TO_PAGE = {
   '/': 'home',
+  '/event': 'home',
+  '/events': 'home',
+  '/event-podcast': 'home',
+  '/new-beginning': 'home',
+  '/2027': 'home',
+  '/vws-series': 'vws-series',
+  '/vws': 'vws-series',
+  '/series': 'vws-series',
   '/speakers': 'speakers',
   '/call-sheet': 'call-sheet',
   '/studio': 'studio',
   '/host': 'host',
-  '/event': 'event-podcast',
-  '/events': 'event-podcast',
-  '/event-podcast': 'event-podcast',
-  '/new-beginning': 'event-podcast',
-  '/2027': 'event-podcast',
   '/register': 'register',
   '/apply': 'register',
 }
 
 const PAGE_TO_PATH = {
   home: '/',
+  'vws-series': '/vws-series',
   speakers: '/speakers',
   'call-sheet': '/call-sheet',
   studio: '/studio',
   host: '/host',
-  'event-podcast': '/event',
   register: '/register',
 }
 
@@ -60,7 +63,7 @@ export default function App() {
   const [active, setActive] = useState(0)
   const [profile, setProfile] = useState(null)
   const [applyOpen, setApplyOpen] = useState(false)
-  const [intro, setIntro] = useState(() => getInitialPage() === 'home')
+  const [intro, setIntro] = useState(() => getInitialPage() === 'vws-series')
 
   useEffect(() => {
     const onOpen = () => setApplyOpen(true)
@@ -120,6 +123,13 @@ export default function App() {
       />
       <main id="top">
         {page === 'home' && (
+          <EventPodcastPage
+            onNavigate={navigate}
+            onOpenApply={() => setApplyOpen(true)}
+          />
+        )}
+
+        {page === 'vws-series' && (
           <>
             <Hero player={player} onNavigate={navigate} />
             <DubaiHighlight onNavigate={navigate} onOpenApply={() => setApplyOpen(true)} />
@@ -174,13 +184,6 @@ export default function App() {
 
         {page === 'host' && (
           <HostSection isPage onNavigate={navigate} />
-        )}
-
-        {page === 'event-podcast' && (
-          <EventPodcastPage
-            onNavigate={navigate}
-            onOpenApply={() => setApplyOpen(true)}
-          />
         )}
 
         {page === 'register' && (

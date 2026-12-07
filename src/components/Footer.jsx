@@ -17,7 +17,7 @@ export default function Footer() {
           </div>
           <div className="site-footer-col">
             <span className="mono site-footer-heading">Contact &amp; Studio</span>
-            <a href="mailto:drppodcasts@gmail.com">drppodcasts@gmail.com</a>
+            <a href="mailto:contact@drppodcastseries.com">contact@drppodcastseries.com</a>
             <span>Recorded at Dr. P Studio</span>
             <span>Season 01 · 2026</span>
           </div>
